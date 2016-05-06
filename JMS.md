@@ -52,3 +52,6 @@ The test suite consists of three test cases see below config file:
         <munit:set payload="#[&quot;This is a sample outbound message&quot;]" doc:name="Set Message"/>
         <flow-ref name="jmsOutboundFlow" doc:name="jmsOutboundFlow"/>
     </munit:test>
+
+
+It is important to take note that mock-inbounds and mock-connectors are set false, so that we can call the inbound endpoints and other connectors. The first test case dispatch a message to the inbound endpoint using the Mule Client. The second test case is similar to the first, the only difference is that it make use of JMS outbound endpoint. The last one calls the other flow with the outbound JMS connector which will send a message to the queue, expect that the inbound queue will be triggered here as well since it is still listening on the same queue.
