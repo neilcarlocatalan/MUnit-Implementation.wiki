@@ -2,17 +2,17 @@
 
 * TDD lifecycle:
  
-Add a test
+       * Add a test
 
-Run all tests and see if the new test fails
+       * Run all tests and see if the new test fails
 
-Write some code
+       * Write some code
 
-Run tests
+       * Run tests
 
-Refactor code
+       * Refactor code
 
-Repeat
+       * Repeat
 
 * TDD will force Mule developers to modularize flows.
 
