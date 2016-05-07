@@ -28,6 +28,9 @@
 
 * Some would argue that anything we do on JUnit for a Mule app can be done using MUnit and vice versa. I believe it is more of the preference and what you exactly needed to do. So make your choice! :)
 
+
+* TODO: write about the parametized way of coding.
+
 * As of the date of writing this, MUnit still have limitations. One worth mentioning, is when you are testing domain's shared resource. As of now there is no way in MUnit to shared resource. see this link: https://forums.mulesoft.com/questions/41788/shared-resources-from-domain-project-are-not-seen.html#answer-41815
 
 * Another limitation is that when testing APIkit it seems MUnit 1.1.0 does not supports it, however MUnit 1.1.1 supports it.
