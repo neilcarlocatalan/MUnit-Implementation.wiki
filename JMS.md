@@ -1,4 +1,4 @@
-JMS Implementation
+### JMS MUnit Implementation
 
 For JMS implementation, I make use of the embedded ActiveMQ message broker. The benefit for this is that I don't need to have a complex mock definition and the test will be more close to reality. Below is the spring bean for starting the embedded ActiveMQ, it will automatically start by the mule or spring framework I believe.
 
